@@ -1,5 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
-import { BrowserRouter, Routes, Route, Link, NavLink, useLocation } from 'react-router-dom'
+import { HashRouter, Routes, Route, Link, NavLink, useLocation } from 'react-router-dom'
+
+const BASE = import.meta.env.BASE_URL
 
 const WA_LINK = 'https://wa.me/918652199235?text=Hi,%20I%20would%20like%20to%20know%20more%20about%20The%20Curious%20Curtain'
 
@@ -46,7 +48,7 @@ function Navbar() {
   return (
     <header className={`navbar${solid ? ' navbar--scrolled' : ''}`}>
       <Link to="/" className="navbar__logo">
-        <img src="/TCC_Logo_White.png" alt="The Curious Curtain" />
+        <img src={`${BASE}TCC_Logo_White.png`} alt="The Curious Curtain" />
       </Link>
       <nav className={`navbar__links${open ? ' navbar__links--open' : ''}`}>
         {links.map(l => (
@@ -125,25 +127,25 @@ const STORY_PANELS = [
     tag: 'Our Beginning',
     heading: 'Born from a belief that every human is born to create.',
     body: 'Tucked in the heart of Borivali, The Curious Curtain started as a dream — a warm, intimate space where stories come alive and creativity has no ceiling.',
-    img: '/tcc_space.jpg',
+    img: `${BASE}tcc_space.jpg`,
   },
   {
     tag: 'Our Space',
     heading: 'A 400 sq ft stage that feels like home.',
     body: 'With 25 seats, a proper stage, AC, and a cozy vibe — our venue is perfect for open mics, intimate shows, workshops, shoots, and small gatherings.',
-    img: '/tcc_aboutme.jpg',
+    img: `${BASE}tcc_aboutme.jpg`,
   },
   {
     tag: 'Our Programs',
     heading: 'From theatre to dance, music to voice.',
     body: 'We run transformative workshops for kids, teens, and adults. No prior experience needed — just curiosity and the willingness to show up.',
-    img: '/aboutme_camp.jpg',
+    img: `${BASE}aboutme_camp.jpg`,
   },
   {
     tag: 'Our Founder',
     heading: 'Guided by Trupti Gaikwad.',
     body: 'A trained actress, theatre practitioner, and educator driven by emotional intelligence and child psychology. Her mission: make performing arts accessible to every human being.',
-    img: '/trupti_home.png',
+    img: `${BASE}trupti_home.png`,
   },
 ]
 
@@ -371,7 +373,7 @@ function HomeFounder() {
   return (
     <section className="founder section" ref={ref}>
       <div className={`founder__img${visible ? ' animate-left' : ''}`}>
-        <img src="/trupti_home.png" alt="Trupti Gaikwad" />
+        <img src={`${BASE}trupti_home.png`} alt="Trupti Gaikwad" />
         <div className="founder__badge">Founder &amp; Facilitator</div>
       </div>
       <div className={`founder__text${visible ? ' animate-right' : ''}`} style={{ animationDelay: '0.15s' }}>
@@ -448,7 +450,7 @@ function AboutPage() {
             <p>Tucked away in the heart of Borivali, The Curious Curtain is a cozy haven where everyone can create, connect, and grow. With a warm 25-seat space, we're here to bring your stories to life through performances and transformative workshops.</p>
           </div>
           <div className="page-hero__img">
-            <img src="/tcc_aboutme.jpg" alt="The Curious Curtain" />
+            <img src={`${BASE}tcc_aboutme.jpg`} alt="The Curious Curtain" />
           </div>
         </div>
       </section>
@@ -470,7 +472,7 @@ function AboutPage() {
 
       <section className="about-offer section" ref={ref3}>
         <div className={`about-offer__img${v3 ? ' animate-in' : ''}`}>
-          <img src="/aboutme_space.jpg" alt="Space Rental" />
+          <img src={`${BASE}aboutme_space.jpg`} alt="Space Rental" />
         </div>
         <div className={`about-offer__text${v3 ? ' animate-in' : ''}`} style={{ animationDelay: '0.2s' }}>
           <h2>Space Rental</h2>
@@ -498,7 +500,7 @@ function AboutPage() {
           </ul>
         </div>
         <div className={`about-offer__img${v4 ? ' animate-in' : ''}`} style={{ animationDelay: '0.2s' }}>
-          <img src="/aboutme_camp.jpg" alt="Programs" />
+          <img src={`${BASE}aboutme_camp.jpg`} alt="Programs" />
         </div>
       </section>
 
@@ -694,7 +696,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer__grid">
         <div className="footer__col">
-          <img src="/logo_footer.png" alt="The Curious Curtain" />
+          <img src={`${BASE}logo_footer.png`} alt="The Curious Curtain" />
         </div>
         <div className="footer__col">
           <p>Space available for rent and performing arts.</p>
@@ -739,7 +741,7 @@ function WhatsAppBubble() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <ScrollToTop />
       <Navbar />
       <Routes>
@@ -751,6 +753,6 @@ export default function App() {
       </Routes>
       <Footer />
       <WhatsAppBubble />
-    </BrowserRouter>
+    </HashRouter>
   )
 }
