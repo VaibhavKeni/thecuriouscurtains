@@ -251,10 +251,10 @@ function StoryScroller() {
 }
 
 const HOME_SERVICES = [
-  { img: '/space_rental_home.png', icon: 'fa-door-open', title: 'Space Rental', desc: 'Open mics, workshops, shoots, intimate shows & small gatherings.', to: '/studio' },
-  { img: '/acting_home.png', icon: 'fa-masks-theater', title: 'Acting', desc: 'Stage & screen acting, character building, theatre production.', to: '/services' },
-  { img: '/dance_home.png', icon: 'fa-music', title: 'Dance', desc: 'Bollywood, Hip Hop, Kathak, Freestyle & Folk Dance.', to: '/services' },
-  { img: '/voice_home.png', icon: 'fa-microphone', title: 'Voice & Speech', desc: 'Voice projection, diction, expressive reading & voice acting.', to: '/services' },
+  { img: `${BASE}space_rental_home.png`, icon: 'fa-door-open', title: 'Space Rental', desc: 'Open mics, workshops, shoots, intimate shows & small gatherings.', to: '/studio' },
+  { img: `${BASE}acting_home.png`, icon: 'fa-masks-theater', title: 'Acting', desc: 'Stage & screen acting, character building, theatre production.', to: '/services' },
+  { img: `${BASE}dance_home.png`, icon: 'fa-music', title: 'Dance', desc: 'Bollywood, Hip Hop, Kathak, Freestyle & Folk Dance.', to: '/services' },
+  { img: `${BASE}voice_home.png`, icon: 'fa-microphone', title: 'Voice & Speech', desc: 'Voice projection, diction, expressive reading & voice acting.', to: '/services' },
 ]
 
 function HomeServices() {
@@ -521,35 +521,35 @@ const SERVICES_LIST = [
   {
     title: 'Acting Classes',
     desc: 'Master the art of performance on stage and screen.',
-    img: '/acting.jpg',
+    img: `${BASE}acting.jpg`,
     items: ['Stage Acting', 'Screen Acting', 'Character Building', 'Content Development', 'Theatre Production'],
     reverse: false,
   },
   {
     title: 'Dance Classes',
     desc: 'Move to the rhythm of your choice.',
-    img: '/dance.jpg',
+    img: `${BASE}dance.jpg`,
     items: ['Bollywood', 'Hip Hop', 'Freestyle', 'Folk Dance', 'Kathak'],
     reverse: true,
   },
   {
     title: 'Music Classes',
     desc: 'Find your voice and understand melody.',
-    img: '/music.jpg',
+    img: `${BASE}music.jpg`,
     items: ['Light Vocal', 'Voice Modulation', 'Basic Music Theory'],
     reverse: false,
   },
   {
     title: 'Voice & Speech Training',
     desc: 'Speak with confidence and clarity.',
-    img: '/voice.jpg',
+    img: `${BASE}voice.jpg`,
     items: ['Voice Projection', 'Voice Acting', 'Diction & Clarity', 'Expressive Reading'],
     reverse: true,
   },
   {
     title: 'Space Rental',
     desc: 'Our intimate 25-seat venue, complete with a stage and cozy ambiance, is perfect for:',
-    img: '/tcc_aboutme.jpg',
+    img: `${BASE}tcc_aboutme.jpg`,
     items: ['Open Mic', 'Stand-up Comedy', 'Small Gatherings', 'Poetry Reading', 'Intimate Theatre Shows'],
     reverse: false,
   },
@@ -600,10 +600,10 @@ function StudioPage() {
   const [ref3, v3] = useInView()
 
   const AMENITIES = [
-    { icon: '/ac_org.svg', label: 'AC' },
-    { icon: '/area_org.svg', label: '400 sq ft' },
-    { icon: '/metro_org.svg', label: 'Near Metro' },
-    { icon: '/washroom_orange.svg', label: 'Washroom' },
+    { icon: `${BASE}ac_org.svg`, label: 'AC' },
+    { icon: `${BASE}area_org.svg`, label: '400 sq ft' },
+    { icon: `${BASE}metro_org.svg`, label: 'Near Metro' },
+    { icon: `${BASE}washroom_orange.svg`, label: 'Washroom' },
   ]
 
   return (
@@ -624,7 +624,7 @@ function StudioPage() {
 
       <section className="studio-gallery section" ref={ref2}>
         <div className={`studio-gallery__grid${v2 ? ' animate-in' : ''}`}>
-          {['/studio1.png', '/studio2.png', '/studio3.png', '/studio4.png'].map((src, i) => (
+          {[`${BASE}studio1.png`, `${BASE}studio2.png`, `${BASE}studio3.png`, `${BASE}studio4.png`].map((src, i) => (
             <img key={i} src={src} alt={`Studio ${i + 1}`} />
           ))}
         </div>
