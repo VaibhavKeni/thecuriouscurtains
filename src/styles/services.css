@@ -1,0 +1,35 @@
+/* ── SERVICES PAGE STYLES ── */
+.services-page-hero { background: linear-gradient(135deg, var(--dark-2) 0%, var(--dark-3) 100%); text-align: center; position: relative; overflow: hidden; min-height: 420px; display: flex; align-items: center; justify-content: center; }
+.services-page-hero::before { content: ''; position: absolute; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(253,152,0,0.09) 0%, transparent 70%); top: -150px; right: -150px; pointer-events: none; }
+.services-page-hero__inner { position: relative; z-index: 1; }
+.services-hero-icons { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.services-hero-icon { position: absolute; font-size: clamp(2rem, 5vw, 4rem); color: var(--orange); opacity: 0.12; }
+.services-hero-icon:nth-child(1) { top: 15%; left: 8%; }
+.services-hero-icon:nth-child(2) { top: 55%; left: 18%; }
+.services-hero-icon:nth-child(3) { top: 20%; right: 10%; }
+.services-hero-icon:nth-child(4) { top: 65%; right: 8%; }
+.services-hero-icon:nth-child(5) { top: 40%; left: 50%; }
+
+.svc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; background: var(--dark); position: relative; overflow: hidden; }
+.svc-row:nth-child(even) { background: var(--dark-2); }
+.svc-row--reverse { direction: rtl; }
+.svc-row--reverse > * { direction: ltr; }
+.svc-row__bg-num { position: absolute; font-family: var(--font-display); font-size: clamp(8rem, 18vw, 16rem); font-weight: 800; color: rgba(255,255,255,0.025); line-height: 1; pointer-events: none; user-select: none; right: 4%; top: 50%; transform: translateY(-50%); z-index: 0; }
+.svc-row--reverse .svc-row__bg-num { right: auto; left: 4%; }
+.svc-row__icon-wrap { display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 16px; background: color-mix(in srgb, var(--svc-color) 15%, transparent); border: 1px solid color-mix(in srgb, var(--svc-color) 35%, transparent); color: var(--svc-color); font-size: 1.3rem; margin-bottom: 20px; transition: background 0.3s, transform 0.3s; }
+.svc-row__icon-wrap:hover { background: color-mix(in srgb, var(--svc-color) 25%, transparent); transform: rotate(-6deg) scale(1.1); }
+.svc-row__text { position: relative; z-index: 1; }
+.svc-row__text h2 { font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.6rem); margin-bottom: 12px; }
+.svc-row__text p { color: var(--text); margin-bottom: 24px; line-height: 1.8; }
+.svc-row__text ul { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
+.svc-row__text ul li { display: flex; align-items: center; gap: 12px; color: var(--text-light); font-size: 0.95rem; padding: 10px 16px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; transition: background 0.25s, border-color 0.25s, transform 0.25s; }
+.svc-row__text ul li:hover { background: rgba(253,152,0,0.06); border-color: rgba(253,152,0,0.2); transform: translateX(6px); }
+.svc-row--reverse .svc-row__text ul li:hover { transform: translateX(-6px); }
+.svc-row__bullet { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.svc-row__cta { margin-top: 8px; }
+.svc-row__img-wrap { position: relative; z-index: 1; }
+.svc-row__img-inner { border-radius: var(--radius); overflow: hidden; position: relative; box-shadow: var(--shadow-lg); }
+.svc-row__img-inner img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.svc-row__img-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,5,10,0.75) 0%, transparent 55%); transition: opacity 0.4s; }
+.svc-row__img-badge { position: absolute; bottom: 16px; left: 16px; display: flex; align-items: center; gap: 8px; padding: 8px 16px; background: rgba(10,10,15,0.65); border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px); border-radius: 50px; color: var(--white); font-size: 0.8rem; font-weight: 600; }
+.svc-row__glow { position: absolute; inset: 20px; border-radius: 50%; background: radial-gradient(ellipse at center, color-mix(in srgb, var(--svc-color, #FD9800) 20%, transparent) 0%, transparent 70%); filter: blur(32px); z-index: -1; pointer-events: none; }

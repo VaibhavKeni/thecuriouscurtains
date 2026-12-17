@@ -1,0 +1,14 @@
+/* ── ABOUT PAGE STYLES ── */
+.about-page-hero { overflow: hidden; }
+
+.about-story { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; background: var(--dark); }
+.about-story__col h2 { font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 16px; }
+.about-story__col p { color: var(--text); line-height: 1.8; }
+.about-story__col .svc-row__icon-wrap { margin-bottom: 16px; }
+
+.about-story__card { background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 36px; transition: border-color 0.3s, box-shadow 0.3s; }
+.about-story__card-icon { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 14px; border: 1px solid; font-size: 1.2rem; margin-bottom: 20px; }
+
+.about-cta-pulse-wrap { position: relative; display: inline-flex; align-items: center; justify-content: center; }
+.about-cta-pulse-ring { position: absolute; inset: -4px; border-radius: 50px; background: rgba(253,152,0,0.3); pointer-events: none; z-index: 0; }
+.about-cta-pulse-wrap .btn { position: relative; z-index: 1; }
