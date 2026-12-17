@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output (kept separately for GitHub Pages)
+# dist/ is intentionally committed for GitHub Pages deployment
+
+# Temp / debug files
+build_out.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
